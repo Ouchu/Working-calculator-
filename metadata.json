@@ -1,0 +1,6 @@
+{
+  "name": "Production Max",
+  "description": "An interactive, visual calculator to optimize mathematical variables for maximum product and run economics production returns calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
